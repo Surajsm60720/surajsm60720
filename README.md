@@ -1,1 +1,1 @@
-<img src="assets/profile.svg" alt="Suraj Menon — iOS and web developer in Bengaluru. Building Tether, Saizen, and LifeOS. Profile card tracks public repos, recent pushes, and latest commits." width="900" height="1318" />
+<img src="assets/profile.svg" alt="Suraj Menon — iOS and web developer in Bengaluru. Building Nefarith, Tether, Saizen, and LifeOS. Profile card tracks public repos, recent pushes, and latest commits." width="900" height="1370" />

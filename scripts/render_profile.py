@@ -141,6 +141,7 @@ def build(metrics, now=None):
         )
 
     SITE = {
+        "NEFARITH": "https://github.com/Surajsm60720/nefarith",
         "TETHER": "https://tethersite.vercel.app",
         "SAIZEN": "https://saizen.vercel.app",
         "LIFEOS": "https://lifeossite.vercel.app/",
@@ -172,7 +173,9 @@ def build(metrics, now=None):
     y += ph + GAP
 
     # ── NOW BUILDING ──
-    builds=[("TETHER",["A lid-closed awake utility for macOS, in Swift — keep the",
+    builds=[("NEFARITH",["Five AI companions on macOS who talk in their own voices,",
+                         "remember you, remind you, and open and arrange your apps."]),
+            ("TETHER",["A lid-closed awake utility for macOS, in Swift — keep the",
                        "machine reachable without leaving the lid open."]),
             ("SAIZEN",["Anime streaming on iOS, in Swift. Sources are pluggable, so",
                        "the app ships with none baked in: it reads a module catalog."]),
@@ -257,7 +260,7 @@ def build(metrics, now=None):
     alt=(f"Suraj Menon's GitHub profile as pixel art, lit for {name} in Bengaluru. "
          f"{M['followers']} followers, {M['stars']} stars, {M['repos']} public repositories, "
          f"{M['commits_year']} commits this year, current streak {M['streak_current']} days. "
-         f"Building Tether, Saizen, and LifeOS in Swift."
+         f"Building Nefarith, Tether, Saizen, and LifeOS."
          + (f" Recent: {recent_names}." if recent_names else "")
          + " Contact surajsm218@gmail.com.")
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
@@ -291,7 +294,7 @@ def build(metrics, now=None):
     tx=bx+B*4
     out.append(f'<text x="{tx}" y="{by2+50}" class="nm" fill="{INK}">SURAJ MENON</text>')
     out.append(f'<text x="{tx}" y="{by2+76}" class="rl" fill="{DIM}">iOS &amp; web developer &#183; Bengaluru, India</text>')
-    for i,l in enumerate(["Building Saizen, an anime streaming app for iOS",
+    for i,l in enumerate(["Building Nefarith, AI companions that live on your Mac",
                           "Shipping Next.js and TypeScript on the web",
                           "Automating Linux with Python and Bash"]):
         out.append(f'<g class="ln" style="animation-delay:{i*slot:.2f}s">'
@@ -306,7 +309,7 @@ def build(metrics, now=None):
 def write_readme(height):
     return (
         f'<img src="assets/profile.svg" alt="Suraj Menon — iOS and web developer in Bengaluru. '
-        f'Building Tether, Saizen, and LifeOS. Profile card tracks public repos, recent pushes, '
+        f'Building Nefarith, Tether, Saizen, and LifeOS. Profile card tracks public repos, recent pushes, '
         f'and latest commits." width="{W}" height="{height}" />\n'
     )
 
