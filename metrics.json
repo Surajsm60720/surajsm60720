@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-12T12:34:49+00:00",
+  "followers": 13,
+  "following": 11,
+  "repos": 28,
+  "stars": 7,
+  "commits_year": 679,
+  "prs_year": 107,
+  "contributions": 963,
+  "streak_current": 18,
+  "streak_longest": 18,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 56.6
+    },
+    {
+      "name": "Swift",
+      "pct": 31.7
+    },
+    {
+      "name": "CSS",
+      "pct": 3.9
+    },
+    {
+      "name": "Python",
+      "pct": 3.4
+    },
+    {
+      "name": "JavaScript",
+      "pct": 1.6
+    },
+    {
+      "name": "C++",
+      "pct": 0.5
+    }
+  ],
+  "recent": [
+    {
+      "name": "nefarith",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-12-12",
+      "commit": "chore(hub): log each stage touch and whether the phone or the Mac sen\u2026",
+      "commit_at": "2026-12-12",
+      "commit_oid": "d484123"
+    },
+    {
+      "name": "Resume",
+      "lang": "TeX",
+      "stars": 0,
+      "pushed": "2026-12-11",
+      "commit": "Add Questili and three role-specific resumes.",
+      "commit_at": "2026-12-11",
+      "commit_oid": "5d7c4e2"
+    },
+    {
+      "name": "portfolio",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-12-11",
+      "commit": "feat: show Questili as current and add Nefarith",
+      "commit_at": "2026-12-11",
+      "commit_oid": "d5218f6"
+    },
+    {
+      "name": "LifeOS",
+      "lang": "Swift",
+      "stars": 0,
+      "pushed": "2026-12-08",
+      "commit": "Release v1.0.6",
+      "commit_at": "2026-12-08",
+      "commit_oid": "88875d2"
+    },
+    {
+      "name": "PokeTag",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-11-26",
+      "commit": "fix: decode Gen 7 bags with getPouch7 Free Space packing",
+      "commit_at": "2026-11-26",
+      "commit_oid": "a91e89e"
+    },
+    {
+      "name": "LifeOS-website",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-10-29",
+      "commit": "feat: bring the notebook up to LifeOS 1.0.5",
+      "commit_at": "2026-10-29",
+      "commit_oid": "50b6886"
+    }
+  ]
+}
