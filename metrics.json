@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-18T17:24:25+00:00",
+  "followers": 13,
+  "following": 11,
+  "repos": 28,
+  "stars": 7,
+  "commits_year": 894,
+  "prs_year": 107,
+  "contributions": 1182,
+  "streak_current": 24,
+  "streak_longest": 24,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 57.8
+    },
+    {
+      "name": "Swift",
+      "pct": 30.3
+    },
+    {
+      "name": "Python",
+      "pct": 4.0
+    },
+    {
+      "name": "CSS",
+      "pct": 3.7
+    },
+    {
+      "name": "JavaScript",
+      "pct": 1.7
+    },
+    {
+      "name": "C++",
+      "pct": 0.5
+    }
+  ],
+  "recent": [
+    {
+      "name": "nefarith",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-12-18",
+      "commit": "docs: README screenshots of the current Mac and web UI",
+      "commit_at": "2026-12-18",
+      "commit_oid": "d0dc5b7"
+    },
+    {
+      "name": "portfolio",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-12-14",
+      "commit": "chore(data): weekly GitHub sync",
+      "commit_at": "2026-12-14",
+      "commit_oid": "2bd9880"
+    },
+    {
+      "name": "Resume",
+      "lang": "TeX",
+      "stars": 0,
+      "pushed": "2026-12-11",
+      "commit": "Add Questili and three role-specific resumes.",
+      "commit_at": "2026-12-11",
+      "commit_oid": "5d7c4e2"
+    },
+    {
+      "name": "LifeOS",
+      "lang": "Swift",
+      "stars": 0,
+      "pushed": "2026-12-08",
+      "commit": "Release v1.0.6",
+      "commit_at": "2026-12-08",
+      "commit_oid": "88875d2"
+    },
+    {
+      "name": "PokeTag",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-11-26",
+      "commit": "fix: decode Gen 7 bags with getPouch7 Free Space packing",
+      "commit_at": "2026-11-26",
+      "commit_oid": "a91e89e"
+    },
+    {
+      "name": "LifeOS-website",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-10-29",
+      "commit": "feat: bring the notebook up to LifeOS 1.0.5",
+      "commit_at": "2026-10-29",
+      "commit_oid": "50b6886"
+    }
+  ]
+}
