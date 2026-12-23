@@ -3,6 +3,9 @@
 import json, os, sys, urllib.request, urllib.error
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from equipment import collect_equipment, load_previous_metrics
+
 USER  = os.environ.get("GH_USER", "Surajsm60720")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
@@ -17,12 +20,13 @@ query($login:String!) {
                  orderBy:{field:PUSHED_AT, direction:DESC}) {
       totalCount
       nodes {
-        name isFork stargazerCount pushedAt
+        name isFork stargazerCount pushedAt homepageUrl
         primaryLanguage { name }
         languages(first:8, orderBy:{field:SIZE, direction:DESC}) {
           edges { size node { name } }
         }
         defaultBranchRef {
+          name
           target {
             ... on Commit {
               history(first:1) {
@@ -128,6 +132,8 @@ def main():
 
     cur, longest = streaks(cal["weeks"])
     recent = recent_projects(repos)
+    previous = load_previous_metrics(USER)
+    equipment = collect_equipment(USER, TOKEN, repos, previous.get("equipment") or [])
     out = {
         "generated_at":  datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "followers":     u["followers"]["totalCount"],
@@ -141,6 +147,7 @@ def main():
         "streak_longest": longest,
         "languages":     [{"name": n, "pct": round(v*100/total, 1)} for n, v in top],
         "recent":        recent,
+        "equipment":     equipment,
     }
     path = sys.argv[1] if len(sys.argv) > 1 else "metrics.json"
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
@@ -148,7 +155,7 @@ def main():
         json.dump(out, f, indent=2)
     print(f"{path}: {out['repos']} public repos, {out['stars']} stars, "
           f"{out['contributions']} contributions, streak {cur}/{longest}, "
-          f"{len(recent)} recent")
+          f"{len(recent)} recent, {len(equipment)} equipment")
 
 if __name__ == "__main__":
     main()
